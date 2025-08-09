@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Game UI</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: white;
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 16px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .time {
+            text-align: center;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+        }
+
+        .live-badge {
+            display: inline-block;
+            background: rgba(255, 0, 0, 0.2);
+            color: #ff5555;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .points {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .points li {
+            padding: 6px 0;
+            font-size: 16px;
+        }
+
+        .divider {
+            border-top: 1px dashed rgba(255, 255, 255, 0.3);
+            margin: 16px 0;
+        }
+
+        .button {
+            display: block;
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 12px;
+            width: 100%;
+            margin-bottom: 8px;
+            text-align: left;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .button:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .footer-item {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="time">15:58</div>
+
+        <div class="card">
+            <h2>Viktor</h2>
+            <span class="live-badge">Live</span>
+            <ul class="points">
+                <li>+10</li>
+                <li>+1000</li>
+                <li>+500</li>
+                <li>+250</li>
+                <li>+2000</li>
+                <li>+100</li>
+            </ul>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="card">
+            <h3>Check our news</h3>
+            <button class="button">Open @gamearea</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="card">
+            <h3>Play</h3>
+            <button class="button">Play with Friend</button>
+            <button class="button">Demo Mode</button>
+            <button class="button">Tournament</button>
+        </div>
+
+        <div class="footer">
+            <div class="footer-item">Menu</div>
+            <div class="footer-item">Statistics</div>
+            <div class="footer-item">Partners</div>
+            <div class="footer-item">Profile</div>
+        </div>
+    </div>
+</body>
+</html>
